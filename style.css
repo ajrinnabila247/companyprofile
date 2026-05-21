@@ -1,0 +1,266 @@
+/* RESET & BASE STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: #FFF5F5; /* Pink super soft */
+    color: #5A4A4A;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Fredoka', sans-serif;
+    color: #FF7899; /* Pink cerah tapi soft */
+}
+
+/* NAVBAR */
+header {
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px dashed #FFD1DC;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #AA7A85;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #FF7899;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 8%;
+    min-height: 85vh;
+}
+
+.hero-content {
+    flex: 1;
+    padding-right: 50px;
+}
+
+.badge {
+    background-color: #FFD1DC;
+    color: #FF5376;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #FF7899;
+    color: white;
+    padding: 13px 30px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(255, 120, 153, 0.4);
+    transition: 0.3s transform, 0.3s box-shadow;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 120, 153, 0.6);
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 85%;
+    border-radius: 50% 50% 30% 70% / 50% 60% 40% 50%; /* Efek blob unik aesthetic */
+    border: 8px solid #FFF;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    animation: floating 4s ease-in-out infinite;
+}
+
+/* ABOUT SECTION */
+.about {
+    background-color: #FFE3E8;
+    text-align: center;
+    padding: 80px 15%;
+    margin: 40px 0;
+    border-radius: 50px;
+}
+
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* PRODUCTS SECTION */
+.products {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.products h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 25px;
+    border: 2px solid #FFE3E8;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(255, 120, 153, 0.15);
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    font-size: 14px;
+    color: #8A7A7A;
+    margin-bottom: 15px;
+}
+
+.price {
+    display: block;
+    font-family: 'Fredoka', sans-serif;
+    font-size: 20px;
+    color: #FF5376;
+    font-weight: bold;
+}
+
+/* CONTACT SECTION */
+.contact {
+    text-align: center;
+    padding: 80px 8%;
+    background: linear-gradient(180deg, #FFF5F5 0%, #FFE3E8 100%);
+}
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.btn-whatsapp {
+    background-color: #25D366;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+    transition: 0.3s;
+}
+
+.btn-whatsapp:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #FF7899;
+    color: white;
+    font-weight: bold;
+}
+
+/* ANIMATION EFFECT */
+@keyframes floating {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+/* RESPONSIVE LAYOUT (MOBILE FRIENDLY) */
+@media (max-width: 768px) {
+    header { padding: 15px 5%; flex-direction: column; gap: 10px; }
+    nav ul li { margin: 0 10px; }
+    .hero { flex-direction: column; text-align: center; padding: 40px 5%; }
+    .hero-content { padding-right: 0; margin-bottom: 40px; }
+    .hero-content h1 { font-size: 32px; }
+    .hero-image img { width: 70%; }
+}
